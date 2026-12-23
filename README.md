@@ -6,4 +6,4 @@ Practical experiments and notes while learning Machine Learning.
 
 | # | Topic | Algorithm / Concept | Dataset | Link |
 |---|-------|---------------------|---------|------|
-| 01 | Linear Regression | Gradient Descent, MSE | Boston / Synthetic | [Notebook](notebooks/01_topic_name.ipynb) |
+| 01 | Linear Regression | Gradient Descent, MSE | Boston / Synthetic | [Notebook](notebooks/Linear_Regression.ipynb) |
